@@ -1,6 +1,6 @@
 # Applied AI Portfolio
 
-Welcome to my Applied AI portfolio. This repository showcases selected projects and practical coursework from the Applied AI and Robotics program at Houston Community College (HCC).
+Welcome to my Applied AI portfolio. This repository showcases selected projects and practical coursework from the Applied AI and Robotics program at Houston City College (HCC).
 
 ## About Me
 
