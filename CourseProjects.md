@@ -18,8 +18,8 @@ This page showcases my selected projects and coursework completed throughout the
 ---
 
 ## 1. Machine Learning
-* **Course Number:** [Course Number]
-* **Semester:** [Semester and Year]
+* **Course Number:** ITAI 1371 
+* **Semester:** Spring 2026
 * **Course Repository:** [View Repository](#)
 
 ### Course Overview
@@ -62,19 +62,26 @@ This course introduces fundamental machine learning concepts, including supervis
 This course focuses on how artificial intelligence processes, understands, and generates human language. Topics include text preprocessing, sentiment analysis, text classification, topic modeling, summarization, and language models.
 
 ### Technologies and Tools
-* Python
-* NLTK
-* spaCy
-* Scikit-learn
-* Google Colab
-* Jupyter Notebook
+
+* **Programming Language:** Python
+* **Data Processing:** Pandas, NumPy
+* **Natural Language Processing:** NLTK, spaCy
+* **Machine Learning:** Scikit-learn
+* **Deep Learning and Language Models:** PyTorch, Hugging Face Transformers
+* **Semantic Search and Embeddings:** Sentence Transformers
+* **Multilingual Processing:** Langdetect, SentencePiece
+* **Network Analysis:** NetworkX
+* **Model Serialization:** Joblib
+* **Data Visualization:** Matplotlib, Seaborn
+* **Development Environment:** Google Colab, Jupyter Notebook
+* **Version Control:** Git, GitHub
 
 ### Featured Projects
 
 #### NewsBot – Midterm Project
 * **Objective:** Develop an NLP-based system for processing and analyzing news articles.
 * **Approach:** Apply natural language processing techniques to extract useful information and analyze textual content.
-* **Results:** [Insert project results.]
+* **Results:**  The tuned Logistic Regression model achieved 97.22% classification accuracy, correctly classifying 280 out of 288 test articles. The NewsBot system also integrated sentiment analysis and named entity recognition, although it showed limitations when classifying short news articles.
 
 **Skills Developed:**
 * Text preprocessing
@@ -84,24 +91,32 @@ This course focuses on how artificial intelligence processes, understands, and g
 * Content analysis
 
 **Project Resources:**
-* [Project Documentation](#)
-* [Jupyter Notebook](#)
-* [Results and Visualizations](#)
+* [Project Documentation](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/blob/main/ITAI2373-NewsBot-Midterm/README.md)
+* [Jupyter Notebook](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/blob/main/ITAI2373-NewsBot-Midterm/Midterm_NewsBot_Intelligence_System_CherlukSumdin.ipynb)
 
 #### NewsBot – Final Project
 * **Objective:** Expand the original NewsBot into a comprehensive news analysis platform using advanced NLP techniques.
-* **Approach:** [Describe the features and NLP techniques successfully implemented in the final project.]
-* **Results:** [Insert final project results.]
+* **Approach:** Develop a modular NLP system that integrates news classification, topic modeling using LDA and NMF, sentiment analysis, text summarization, semantic search, multilingual analysis, and a conversational interface.
+* **Results:** he system passed 33 out of 34 functional tests (97.06%). NMF outperformed LDA across all five topic modeling evaluation metrics. Text summarization achieved an average word reduction of 67.66%, while caching reduced response time from 0.4174 seconds to 0.0006 seconds in the caching test.
 
 **Skills Developed:**
 * Advanced content analysis
-* [Additional skill]
-* [Additional skill]
+* Topic modeling (LDA and NMF)
+* Text summarization
+* Semantic search and recommendations
+* Multilingual text processing
+* Conversational AI
+* Modular system development
+* Performance optimization and caching
+* System integration and testing
 
 **Project Resources:**
-* [Project Documentation](#)
-* [Jupyter Notebook](#)
-* [Results and Visualizations](#)
+* [Project Documentation](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/blob/main/ITAI2373-NewsBot-Final/README.md)
+* [Source Code](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/tree/main/ITAI2373-NewsBot-Final/src)
+* [Jupyter Notebook](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/blob/main/ITAI2373-NewsBot-Final/notebook/Final__NewsBot_Intelligence_System_CherlukSumdin.ipynb)
+* [Technical Documentation](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/blob/main/ITAI2373-NewsBot-Final/reports/FP_TechnicalDoc_CherlukSumdin_ITAI2373.pdf)
+* [Executive Summary](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/blob/main/ITAI2373-NewsBot-Final/reports/FP_ExecutiveSummary_CherlukSumdin_ITAI2373.pdf)
+* [Results and Visualizations](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo/tree/main/ITAI2373-NewsBot-Final/data/models/results)
 
 ---
 
