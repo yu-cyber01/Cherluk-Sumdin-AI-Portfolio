@@ -153,6 +153,17 @@ This course explores how artificial intelligence processes and interprets visual
 * **Objective:** Build, train, and evaluate a Convolutional Neural Network (CNN) to distinguish between images of Chihuahuas and muffins.
 * **Approach:** Implement a CNN using PyTorch with convolutional layers, ReLU activation, max pooling, fully connected layers, and dropout. Apply data augmentation and conduct three experiments by adjusting the number of epochs, learning rate, and model architecture.
 * **Results:** The baseline CNN achieved 100% validation accuracy on 30 images. Increasing the number of epochs from 10 to 20 resulted in 90% accuracy, reducing the learning rate to 0.0001 resulted in 83.33% accuracy, and removing the third convolutional layer resulted in 96.67% accuracy. These experiments demonstrated that additional training and changes to model architecture do not always improve performance.
+
+ **Skills Developed:**
+* Digital image representation
+* Color space conversion
+* Image enhancement and filtering
+* Convolution and kernel operations
+* Histogram analysis
+* Geometric transformations
+* Image processing pipeline development
+* Experimental analysis and visualization
+   
 * **Lab Resources:**
 * [View Lab](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/tree/main/Modules/Module%2005%3A%20Convolutional%20Neural%20Networks)
 * [Lab Documentation](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2005%3A%20Convolutional%20Neural%20Networks/README.md)
@@ -161,21 +172,28 @@ This course explores how artificial intelligence processes and interprets visual
 
 
 
-#### Lab 06 – Detection and Segmentation
-* **Objective:** [Describe the lab objective, e.g., Explore object detection and region segmentation pipelines.]
-* **Approach:** [Describe the techniques implemented, e.g., Evaluated bounding box predictions, confidence thresholds, and spatial segmentation masks.]
-* **Results:** [Describe the output or findings, e.g., Identified target objects within complex scenes and evaluated detection accuracy.]
-* **Lab Resources:** [View Lab](#)
+#### Lab 06 – Object Detection and Image Segmentation
+* **Objective:** Explore object detection and instance segmentation using modern computer vision models and understand the differences between specialist models and foundation models.
+* **Approach:** Implement pretrained YOLO11, YOLO11-seg, and SAM 2 models using the Ultralytics library. Experiment with confidence thresholds, bounding box predictions, and pixel-level segmentation masks. Combine YOLO11 and SAM 2 to create a detect-then-segment pipeline.
+* **Results:** YOLO11 detected five people and one laptop in a custom test image, while YOLO11-seg generated seven segmentation masks. The experiments demonstrated that segmentation provides more detailed object boundaries than bounding boxes. However, some segmentation errors occurred when overlapping objects shared similar colors. The combined YOLO11 and SAM 2 pipeline successfully generated segmentation masks using detected bounding boxes.
 
 **Skills Developed:**
-* Image processing
-* Computer vision fundamentals
-* Neural network fundamentals
+* Object detection
+* Instance segmentation
+* Bounding box analysis
+* Confidence threshold tuning
+* Pixel-level mask analysis
+* Pretrained model implementation
+* Foundation model integration
+* Understanding of IoU, precision, recall, and mAP
+
+**Lab Resources:**
+* [View Lab](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/tree/main/Modules/Module%2006%3A%20%20Detection%20and%20segmentation)
 
 **Project Resources:**
-* [Project Documentation](#)
-* [Jupyter Notebook](#)
-* [Results and Visualizations](#)
+* [Project Documentation](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2006%3A%20%20Detection%20and%20segmentation/README.md)
+* [Jupyter Notebook](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2006%3A%20%20Detection%20and%20segmentation/L06_Cherluk_Sumdin_ITAI_1378.ipynb)
+
 
 ---
 
