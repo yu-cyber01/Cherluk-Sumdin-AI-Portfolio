@@ -20,7 +20,7 @@ This page showcases my selected projects and coursework completed throughout the
 ## 1. Machine Learning
 * **Course Number:** ITAI 1371 
 * **Semester:** Spring 2026
-* **Course Repository:** [View Repository](#)
+* **Course Repository:** [View Repository](https://github.com/yu-cyber01/Final__Hotel_Booking_Demand_ITAI1371_WED14406_CherlukSumdin/tree/main)
 
 ### Course Overview
 This course introduces fundamental machine learning concepts, including supervised learning, unsupervised learning, data preprocessing, feature selection, model training, and performance evaluation.
@@ -29,6 +29,7 @@ This course introduces fundamental machine learning concepts, including supervis
 * Python
 * Pandas and NumPy
 * Scikit-learn
+* XGBoost
 * Matplotlib
 * Google Colab
 * Jupyter Notebook
@@ -37,20 +38,25 @@ This course introduces fundamental machine learning concepts, including supervis
 
 #### Hotel Booking Cancellation Prediction
 * **Objective:** Develop a machine learning system that predicts whether a hotel reservation will be canceled based on customer and booking information.
-* **Approach:** Apply data preprocessing, compare multiple classification models, and explore ensemble learning techniques to improve prediction performance.
-* **Results:** [Insert final model performance and evaluation metrics.]
+* **Approach:** Preprocess 119,390 hotel booking records using one-hot encoding and feature scaling. Divide the dataset into 70% training, 15% validation, and 15% testing. Train and compare six classification models: Logistic Regression, Decision Tree, Random Forest, XGBoost, K-Nearest Neighbors, and a calibrated Linear Support Vector Classifier. Combine XGBoost, Decision Tree, and KNN using soft voting and weighted probability ensemble methods.
+* **Results:** XGBoost achieved the best overall performance, with a test accuracy of 87.22%, an F1-score of 82.07%, and a ROC-AUC of 94.76%. The Voting Ensemble achieved 86.82% accuracy, while the weighted ensemble achieved 87.19%. The results demonstrated that combining multiple models does not always improve performance compared to the strongest individual model.
 
 **Skills Developed:**
-* Data preprocessing and feature engineering
-* Classification algorithms
-* Model comparison and evaluation
+* Data cleaning and preprocessing
+* Feature engineering
+* One-hot encoding and feature scaling
+* Supervised machine learning
+* Binary classification
+* Model training and comparison
 * Ensemble learning
+* Probability calibration
+* Performance evaluation
 * Data visualization
 
 **Project Resources:**
-* [Project Documentation](#)
-* [Jupyter Notebook](#)
-* [Results and Visualizations](#)
+* [Project Documentation](https://github.com/yu-cyber01/Final__Hotel_Booking_Demand_ITAI1371_WED14406_CherlukSumdin/blob/main/README.md)
+* [Jupyter Notebook](https://github.com/yu-cyber01/Final__Hotel_Booking_Demand_ITAI1371_WED14406_CherlukSumdin/blob/main/Final_CherlukSumdin.ipynb)
+
 
 ---
 
