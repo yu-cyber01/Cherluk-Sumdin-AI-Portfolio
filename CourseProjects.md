@@ -122,11 +122,11 @@ This course focuses on how artificial intelligence processes, understands, and g
 
 ## 3. Computer Vision
 * **Course Number:** ITAI 1378
-* **Semester:** [Semester and Year]
-* **Course Repository:** [View Repository](#)
+* **Semester:** Fall 2026
+* **Course Repository:** [View Repository](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio)
 
 ### Course Overview
-This course explores how artificial intelligence processes and interprets visual information. Topics include image processing, image classification, object detection, and computer vision model evaluation.
+This course explores how artificial intelligence processes and interprets visual information. Topics include image processing, machine learning, neural networks, convolutional neural networks, object detection, image segmentation, and visual language models.
 
 ### Technologies and Tools
 * Python
@@ -135,20 +135,42 @@ This course explores how artificial intelligence processes and interprets visual
 * Jupyter Notebook
 * Matplotlib
 
-### Featured Projects
+### Featured Labs and Coursework
 
-#### Product Detection for Inventory Management
-* **Objective:** Develop an AI-based inventory system that automatically detects and counts products, including bottles, cans, and cups.
-* **Approach:** Use a pretrained YOLO-based object detection model and conduct multiple experiments to evaluate how different configurations affect detection and counting performance.
-* **Results:** [Insert final counting accuracy, mean absolute error, and average inference time.]
+### Computer Vision Labs
+
+#### Lab 02 – From Pixels to Perception: Image Processing Fundamentals
+* **Objective:** Understand how computers represent digital images and implement fundamental image processing techniques using Python.
+* **Approach:** Explore RGB color channels, grayscale conversion, brightness and contrast adjustments, convolution filters, histogram equalization, and geometric transformations. Conduct three additional experiments to evaluate different brightness levels, Gaussian blur kernel sizes, and rotation angles.
+* **Results:** Grayscale conversion reduced image memory usage from 120,000 to 40,000 bytes, a reduction of approximately 66.67%. The brightness experiment increased mean pixel intensity from 37.95 to 93.39 using a +60 adjustment. The Gaussian blur experiment demonstrated that larger kernel sizes produced smoother images with fewer details. A custom dark dramatic filter was also created by combining brightness adjustment, contrast enhancement, and sharpening.
+
+**Lab Resources:**
+* [Lab Documentation](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2002%20%3A%20Image%20Fundamentals%20and%20Processing/L02%20-%20Image%20Processing%20Fundamentals/README.md)
+* [Jupyter Notebook](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2002%20%3A%20Image%20Fundamentals%20and%20Processing/L02%20-%20Image%20Processing%20Fundamentals/L02_Sumdin_Cherluk_ITAI1378.ipynb)
+* [Image Processing Adventure Quest](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2002%20%3A%20Image%20Fundamentals%20and%20Processing/A02%20-%20Image%20Processing%20Adventure%20Quest/A02_Sole_CherlukSumdin_ITAI%201378.docx)
+
+#### Lab 05 – Convolutional Neural Networks: Chihuahua vs. Muffin
+* **Objective:** Build, train, and evaluate a Convolutional Neural Network (CNN) to distinguish between images of Chihuahuas and muffins.
+* **Approach:** Implement a CNN using PyTorch with convolutional layers, ReLU activation, max pooling, fully connected layers, and dropout. Apply data augmentation and conduct three experiments by adjusting the number of epochs, learning rate, and model architecture.
+* **Results:** The baseline CNN achieved 100% validation accuracy on 30 images. Increasing the number of epochs from 10 to 20 resulted in 90% accuracy, reducing the learning rate to 0.0001 resulted in 83.33% accuracy, and removing the third convolutional layer resulted in 96.67% accuracy. These experiments demonstrated that additional training and changes to model architecture do not always improve performance.
+* **Lab Resources:**
+* [View Lab](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/tree/main/Modules/Module%2005%3A%20Convolutional%20Neural%20Networks)
+* [Lab Documentation](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2005%3A%20Convolutional%20Neural%20Networks/README.md)
+* [Jupyter Notebook](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2005%3A%20Convolutional%20Neural%20Networks/Lab05_CNN_Chihuahua_Muffin_CherlukSumdin.ipynb)
+* [The Original Workshop](https://github.com/patitimoner/workshop-chihuahua-vs-muffin?utm_source=chatgpt.com)
+
+
+
+#### Lab 06 – Detection and Segmentation
+* **Objective:** [Describe the lab objective, e.g., Explore object detection and region segmentation pipelines.]
+* **Approach:** [Describe the techniques implemented, e.g., Evaluated bounding box predictions, confidence thresholds, and spatial segmentation masks.]
+* **Results:** [Describe the output or findings, e.g., Identified target objects within complex scenes and evaluated detection accuracy.]
+* **Lab Resources:** [View Lab](#)
 
 **Skills Developed:**
-* Object detection
-* Image preprocessing
-* Model parameter tuning
-* Automatic object counting
-* Independent test set evaluation
-* Performance analysis
+* Image processing
+* Computer vision fundamentals
+* Neural network fundamentals
 
 **Project Resources:**
 * [Project Documentation](#)
