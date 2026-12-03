@@ -11,7 +11,6 @@ This page showcases my selected projects and coursework completed throughout the
 - [1. Machine Learning](#1-machine-learning)
 - [2. Natural Language Processing](#2-natural-language-processing)
 - [3. Computer Vision](#3-computer-vision)
-- [4. Deep Learning](#4-Deep-learning)
 - [Overall Technical Skills](#overall-technical-skills)
 - [Reflection](#reflection)
 
@@ -199,50 +198,6 @@ This course explores how artificial intelligence processes and interprets visual
 **Project Resources:**
 * [Project Documentation](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2006%3A%20%20Detection%20and%20segmentation/README.md)
 * [Jupyter Notebook](https://github.com/yu-cyber01/Cherluk-Sumdin-Computer-Vision-Portfolio/blob/main/Modules/Module%2006%3A%20%20Detection%20and%20segmentation/L06_Cherluk_Sumdin_ITAI_1378.ipynb)
-
-
----
-
-## 4. Deep Learning
-* **Course Number:** ITAI 2376
-* **Semester:** [Semester and Year]
-* **Course Repository:** [View Repository](#)
-
-### Course Overview
-This course explores neural networks, deep learning architectures, model training, optimization, and evaluation.
-
-### Technologies and Tools
-* [Technology]
-* [Technology]
-* [Technology]
-
-### Featured Project
-
-#### [Project Name]
-* **Objective:** [Describe the purpose of the project.]
-* **Approach:** [Describe the methods used.]
-* **Results:** [Describe the project results.]
-
-**Skills Developed:**
-* [Skill]
-* [Skill]
-* [Skill]
-
-**Project Resources:**
-* [View Project](#)
-
----
-
-## Overall Technical Skills
-
-| Area | Skills |
-| :--- | :--- |
-| **Programming** | Python |
-| **Machine Learning** | Classification, preprocessing, ensemble learning, model evaluation |
-| **Natural Language Processing** | Tokenization, text preprocessing, content analysis |
-| **Computer Vision** | Object detection, automatic counting, performance evaluation |
-| **Development Tools** | GitHub, Google Colab, Jupyter Notebook |
-| **Data Analysis** | Pandas, NumPy, Matplotlib |
 
 ---
 
