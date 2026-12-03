@@ -56,7 +56,7 @@ This course introduces fundamental machine learning concepts, including supervis
 
 ## 2. Natural Language Processing
 * **Course Number:** ITAI 2373
-* **Semester:** [Fall 2026]
+* **Semester:** Fall 2026
 * **Course Repository:** [View Repository](https://github.com/yu-cyber01/ITAI-2373-Natural-Language-Processing-Portfoilo)
 ### Course Overview
 This course focuses on how artificial intelligence processes, understands, and generates human language. Topics include text preprocessing, sentiment analysis, text classification, topic modeling, summarization, and language models.
